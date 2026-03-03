@@ -30,7 +30,7 @@ const handleAllRequest = (requestObject, responseObject) => {
 
         // Route 5 (STUDENT API)
         } else if (url === "/api/student") {
-            const student = {
+            const studentData = {
                 name: "Richard",
                 course: "Node.js",
                 week: "1"
