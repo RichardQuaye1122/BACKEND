@@ -1,0 +1,16 @@
+{
+  "name": "my-http-server",
+  "version": "1.0.0",
+  "description": "node http server",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "nodemon ."
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
